@@ -1,0 +1,14 @@
+{
+  "scrape_date": "2026-02-01T18:34:25.390750",
+  "scrape_type": "incremental",
+  "total_jobs": 0,
+  "stats": {
+    "jobs_reused": 0,
+    "new_jobs": 0,
+    "removed_jobs": 0,
+    "previous_job_count": 0,
+    "new_jobs_added": 0,
+    "jobs_removed": 0
+  },
+  "jobs": []
+}

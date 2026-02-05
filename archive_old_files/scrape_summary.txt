@@ -1,0 +1,13 @@
+AVATURE ATS SCRAPING SUMMARY
+============================================================
+
+Date: 2026-02-01 16:47:32
+Total domains processed: 605
+Domains with jobs: 63
+Total jobs scraped: 2496
+Time taken: 14.70 minutes
+
+Sample job:
+  Title: Search Jobs | Avanade
+  URL: https://careers.avanade.com/jobsenus/JobDetail/Net-Developer-m-w-x/72433
+  Domain: avanade.avature.net

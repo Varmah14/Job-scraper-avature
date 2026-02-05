@@ -1,0 +1,29 @@
+Existing domains: 605
+
+Testing patterns likely NOT in starter pack...
+
+1. Testing company name variations:
+  ✗ Not found: amazoncareers.avature.net
+  ✗ Not found: googlecareers.avature.net
+  ✗ Not found: microsoftcareers.avature.net
+  ✗ Not found: applecareers.avature.net
+  ✗ Not found: metacareers.avature.net
+  ✗ Not found: teslacareers.avature.net
+  ✗ Not found: nvidiajobs.avature.net
+  ✗ Not found: intelcareers.avature.net
+
+2. Testing regional variations of known companies:
+  ✗ Not found: amazonglobal.avature.net
+  ✗ Not found: amazoneu.avature.net
+  ✗ Not found: amazonapac.avature.net
+  ✗ Not found: googleemea.avature.net
+  ✗ Not found: microsoftglobal.avature.net
+
+3. Testing mid-tier companies:
+
+4. Testing consulting firms:
+
+============================================================
+DISCOVERY TEST RESULTS
+============================================================
+Total new domains found: 0

@@ -1,0 +1,15 @@
+# Python Dependencies for Avature ATS Scraper
+
+requests==2.31.0        # HTTP library for making web requests
+beautifulsoup4==4.12.2  # HTML parsing library
+lxml==4.9.3             # XML/HTML parser (used by BeautifulSoup)
+
+# All other imports are from Python standard library:
+# - xml.etree.ElementTree (XML parsing)
+# - json (JSON handling)
+# - re (regular expressions)
+# - time (delays)
+# - urllib.parse (URL parsing)
+# - concurrent.futures (parallel processing)
+# - collections (data structures)
+# - logging (logging)

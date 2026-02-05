@@ -1,0 +1,59 @@
+AVATURE SCRAPER - FILE STRUCTURE
+=================================
+
+MAIN SCRAPERS (Choose One)
+---------------------------
+✅ incremental_with_discovery.py  ← RECOMMENDED (discovers domains + fast updates)
+   fixed_incremental_scraper.py  ← Fast updates only (no discovery)
+   run_full_scrape.py            ← Full scrape (use for first time or weekly)
+
+CORE LIBRARIES
+--------------
+avature_scraper.py              ← Main scraper class (used by all scrapers)
+enhanced_discovery.py           ← Domain discovery (Certificate Transparency)
+avature_domain_discovery.py    ← Alternative discovery methods
+
+INPUT FILES
+-----------
+input_avature_domains.txt       ← 605 base Avature domains (required)
+avature_starter_pack.txt        ← Original 781K URLs (reference only)
+
+OUTPUT FILES (Generated)
+------------------------
+avature_jobs.json               ← All scraped jobs (JSON format)
+avature_jobs.csv                ← All scraped jobs (CSV format)
+avature_jobs_backup_*.json      ← Automatic dated backups
+all_avature_domains.txt         ← Complete domain list (base + discovered)
+newly_discovered_domains.txt    ← New domains found by discovery
+scraper.log                     ← Detailed execution log
+
+UTILITIES
+---------
+analyze_results.py              ← Analyze scraped data (stats, top domains, etc.)
+monitor_progress.sh             ← Monitor scraper progress in real-time
+test_scraper.py                 ← Quick test on 3 sample domains
+
+DOCUMENTATION
+-------------
+README.md                       ← Getting started guide
+APPROACH.md                     ← Technical details and architecture
+SCRAPER_OPTIONS.md              ← Detailed comparison of all scraper options
+requirements.txt                ← Python dependencies
+
+ARCHIVED (Old/Redundant)
+------------------------
+archive_old_files/              ← 23 old files moved here for reference
+
+QUICK COMMANDS
+--------------
+# Daily use (recommended)
+python3 incremental_with_discovery.py
+
+# Fast (no discovery)
+python3 fixed_incremental_scraper.py
+
+# Monitor
+./monitor_progress.sh
+
+# Analyze
+python3 analyze_results.py
